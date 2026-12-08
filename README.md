@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/awesome-ai-devops.png" alt="Awesome AI DevOps: 43 open-source AI tools for DevOps, SRE and Kubernetes" width="520">
+
 # 🤖 Awesome AI DevOps [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated list of AI agents, MCP servers and LLM tools for DevOps, SRE, Kubernetes, IaC and CI/CD.**
