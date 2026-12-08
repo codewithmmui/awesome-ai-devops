@@ -157,6 +157,11 @@ Running AI in production? Monitor it like any other service.
 
 Know a great open-source tool that belongs here? Contributions are very welcome. Read the [contribution guidelines](CONTRIBUTING.md), then open a pull request.
 
+## More from me
+
+- [devops-ai-prompts](https://github.com/codewithmmui/devops-ai-prompts) - Copy-paste AI prompts for Kubernetes, Terraform, CI/CD and incidents.
+- [agents-md-for-infra](https://github.com/codewithmmui/agents-md-for-infra) - AGENTS.md / CLAUDE.md templates that keep AI agents safe in infra repos.
+
 ## Related lists
 
 - [devops-exercises](https://github.com/bregman-arie/devops-exercises) - DevOps interview questions and exercises.
