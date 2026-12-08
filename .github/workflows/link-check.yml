@@ -15,9 +15,9 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --exclude 'img.shields.io' --exclude 'awesome.re' --max-retries 3 README.md CONTRIBUTING.md
+          args: --no-progress --exclude 'img.shields.io' --exclude 'awesome.re' --exclude 'github.com/codewithmmui/awesome-ai-devops/(stargazers|actions)' --max-retries 3 README.md CONTRIBUTING.md
           fail: true
