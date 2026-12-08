@@ -159,6 +159,8 @@ Know a great open-source tool that belongs here? Contributions are very welcome.
 
 ## More from me
 
+- [k8s-troubleshooting-playbook](https://github.com/codewithmmui/k8s-troubleshooting-playbook) - Step-by-step fixes for common Kubernetes errors.
+- [devops-scenario-interviews](https://github.com/codewithmmui/devops-scenario-interviews) - Real-world DevOps interview scenarios with model answers.
 - [devops-ai-prompts](https://github.com/codewithmmui/devops-ai-prompts) - Copy-paste AI prompts for Kubernetes, Terraform, CI/CD and incidents.
 - [agents-md-for-infra](https://github.com/codewithmmui/agents-md-for-infra) - AGENTS.md / CLAUDE.md templates that keep AI agents safe in infra repos.
 
