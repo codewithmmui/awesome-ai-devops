@@ -99,6 +99,7 @@ New to AI in DevOps? Start with these, each takes under 15 minutes to try:
 
 - [Claude Code Action](https://github.com/anthropics/claude-code-action) ![stars](https://img.shields.io/github/stars/anthropics/claude-code-action?style=flat-square&label=%E2%AD%90) - Run Claude Code in GitHub Actions for PR reviews and fixes triggered by `@claude`.
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) ![stars](https://img.shields.io/github/stars/The-PR-Agent/pr-agent?style=flat-square&label=%E2%AD%90) - Open-source AI pull request reviewer for GitHub, GitLab and Bitbucket.
+- [ProPR](https://github.com/integry/propr) ![stars](https://img.shields.io/github/stars/integry/propr?style=flat-square&label=%E2%AD%90) - Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 
 ## Terminal coding agents
 
